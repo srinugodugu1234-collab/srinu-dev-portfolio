@@ -316,7 +316,7 @@ function Hero({ dark }) {
                   ["Email", "srinugodugu112233@gmail.com"],
                   ["Phone", "+91 6304175312"],
                   ["Availability", "Full Time"],
-                  ["Experience", "Oct 2025 – Present"],
+                  ["Experience", "JUNE 2025 – Present"],
                   ["Education", "B.Tech CSE – CGPA 8.13"],
                 ].map(([key, val]) => (
                   <div key={key} className={`border-b ${lb} pb-2.5`}>
@@ -366,7 +366,7 @@ function Experience({ dark }) {
         </AnimatedSection>
         <AnimatedSection delay={0.1}>
           <div className={`border ${cb} rounded-2xl p-8 mb-14 ${cbg} hover:border-yellow-400/30 transition-colors duration-300`}>
-            <TimelineItem dark={dark} title="Full Stack Developer / Data Pipeline Developer" subtitle="Brain Serve Pvt. Ltd." date="October 2025 – Present"
+            <TimelineItem dark={dark} title="Full Stack Developer / Data Pipeline Developer" subtitle="Brain Serve Pvt. Ltd." date="JUNE 2025 – Present"
               desc="Developing and maintaining full-stack modules for the OYS platform. Building REST APIs in Node.js, designing ETL pipelines in Oracle 19c/21c, creating responsive UIs in React JS, and automating workflows using AutoSys scheduling." />
           </div>
         </AnimatedSection>
